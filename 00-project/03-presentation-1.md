@@ -5,13 +5,16 @@
 - Témavezető: Sári Dávid  
 - Projektazonosító: 2026_SD_04
 
+---
 ## Probléma
 - Egy kirakó hiányzó darabjának megtalálása időigényes lehet, különösen sok hasonló alakú vagy mintázatú darab esetén.
 - A projekt célja egy mobilon is használható webalkalmazás fejlesztése, amely fényképek alapján megkeresi és rangsorolja a hiányzó helyhez illeszkedő darabokat, figyelembe véve azok alakját, elforgatását és a szomszédos képrészleteket.
 
+---
 ## Célfelhasználók
 - Kirakóval foglalkozó felhasználók, akik gyorsabban szeretnék megtalálni a hiányzó darabot.
 
+---
 ## Tervezett hatókör
 ### A rendszer fő funkciói:
 - Projektek létrehozása, mentése és folytatása.
@@ -21,11 +24,13 @@
 - Illeszkedő darabok keresése és rangsorolása geometriai, illetve képi jellemzők alapján.
 - Találatok vizuális összehasonlítása, behelyezés jóváhagyása és visszavonása.
 
+---
 ## Kezdeti felhasználói utak
 1. **Projekt létrehozása:** A felhasználó képeket készít vagy tölt fel a szabad darabokról, amelyeket a rendszer felismer és elkülönít.
 2. **Hiányzó hely kijelölése:** A felhasználó megadja a hiányzó helyet, majd szükség esetén javítja a kontúrokat.
 3. **Megfelelő darab keresése:** A rendszer rangsorolja a lehetséges darabokat, a felhasználó pedig megtekinti és jóváhagyja a legjobb találatot.
 
+---
 ## Következő lépések
 - Elsőként a képfeldolgozási és kontúrfelismerési prototípus készítése.
 - Kontúrok összehasonlítása és a geometriai illesztési módszer kidolgozása, majd a képi információkat is figyelembe vevő rangsorolás.
