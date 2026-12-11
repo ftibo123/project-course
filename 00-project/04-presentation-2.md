@@ -60,7 +60,7 @@ Az Axum fő feladata a frontend és a szerver közötti kommunikáció biztosít
 - A keresési eredmények és a darabok elforgatási adatai JSON formátumban történő továbbítása.
 - A projektek és a jóváhagyott behelyezések állapotának kezelése.
 
-Például egy kontúr a következő JSON-struktúrában küldhető vissza a böngészőnek:
+Például egy kontúr a következő JSON struktúrában küldhető vissza a böngészőnek:
 
 ```
 {
